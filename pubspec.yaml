@@ -1,6 +1,8 @@
 name: glideglass_nav
 description: "A premium, Apple-inspired Liquid Glass bottom navigation bar for Flutter with real-time blur, glossy reflections, dynamic liquid morphing, and continuous drag interaction."
 version: 0.1.0
+homepage: https://github.com/ameen-alavi/glideglass_nav
+repository: https://github.com/ameen-alavi/glideglass_nav
 
 environment:
   sdk: ^3.6.0
