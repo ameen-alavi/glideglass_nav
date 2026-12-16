@@ -1,0 +1,59 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+**/.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ / Android Studio / VS Code
+*.iml
+*.ipr
+*.iws
+.idea/
+**/.idea/
+.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+**/.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+build/
+**/build/
+/coverage/
+pubspec.lock
+example/pubspec.lock
+
+# Stray root iOS generated artifacts (actual iOS runner is inside example/ios/)
+/ios/
+
+# Example platform caches & generated artifacts
+example/**/.gradle/
+example/**/Pods/
+example/**/ephemeral/
+example/**/xcuserdata/
+example/**/project.xcworkspace/xcuserdata/
+example/**/Runner.xcworkspace/xcuserdata/
+example/**/Generated.xcconfig
+example/**/flutter_export_environment.sh
+example/**/GeneratedPluginRegistrant.*
+example/android/app/debug/
+example/android/app/profile/
+example/android/app/release/
+
+# Symbolication & obfuscation related
+app.*.symbols
+app.*.map.json

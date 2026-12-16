@@ -1,0 +1,48 @@
+# Build outputs & Flutter caches
+build/
+**/build/
+.dart_tool/
+**/.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+doc/
+coverage/
+
+# Stray root iOS generated files (actual iOS runner is inside example/ios/)
+/ios/
+
+# Platform build & ephemeral caches inside example/
+example/**/.gradle/
+example/**/Pods/
+example/**/ephemeral/
+example/**/xcuserdata/
+example/**/project.xcworkspace/xcuserdata/
+example/**/Runner.xcworkspace/xcuserdata/
+example/**/Generated.xcconfig
+example/**/flutter_export_environment.sh
+example/**/GeneratedPluginRegistrant.*
+example/android/app/debug/
+example/android/app/profile/
+example/android/app/release/
+example/linux/flutter/ephemeral/
+example/windows/flutter/ephemeral/
+example/macos/Flutter/ephemeral/
+example/ios/Flutter/ephemeral/
+example/ios/Flutter/.last_build_id
+
+# Lockfiles
+pubspec.lock
+example/pubspec.lock
+
+# IDE & OS metadata
+.idea/
+**/.idea/
+*.iml
+*.ipr
+*.iws
+.DS_Store
+**/.DS_Store
+.metadata
+*.log

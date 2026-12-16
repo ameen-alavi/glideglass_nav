@@ -1,0 +1,24 @@
+name: glideglass_nav
+description: "A premium, Apple-inspired Liquid Glass bottom navigation bar for Flutter with real-time blur, glossy reflections, dynamic liquid morphing, and continuous drag interaction."
+version: 0.1.0
+
+environment:
+  sdk: ^3.6.0
+  flutter: ">=3.27.0"
+
+platforms:
+  android:
+  ios:
+  linux:
+  macos:
+  web:
+  windows:
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
